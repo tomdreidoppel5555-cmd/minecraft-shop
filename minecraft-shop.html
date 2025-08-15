@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Minecraft Shop</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(135deg, #0f0f0f, #1c1c1c);
+      color: #fff;
+    }
+
+    header {
+      text-align: center;
+      padding: 40px 20px;
+      background: linear-gradient(90deg, #0d9488, #2563eb);
+      color: white;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.4);
+    }
+
+    header h1 {
+      font-size: 2.5rem;
+      margin: 0;
+    }
+
+    .container {
+      width: 90%;
+      max-width: 1200px;
+      margin: 40px auto;
+    }
+
+    h2 {
+      text-align: center;
+      margin-bottom: 20px;
+      font-size: 2rem;
+      color: #22d3ee;
+    }
+
+    .card-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: #1e1e2e;
+      border-radius: 15px;
+      padding: 20px;
+      text-align: center;
+      transition: transform 0.2s, box-shadow 0.2s;
+      border: 2px solid #2dd4bf;
+    }
+
+    .card:hover {
+      transform: scale(1.05);
+      box-shadow: 0 8px 20px rgba(0, 255, 200, 0.3);
+    }
+
+    .card h3 {
+      margin-bottom: 10px;
+      color: #22d3ee;
+    }
+
+    .price {
+      font-size: 1.3rem;
+      font-weight: bold;
+      margin: 10px 0;
+      color: #fbbf24;
+    }
+
+    button {
+      background: #22d3ee;
+      color: black;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 8px;
+      font-size: 1rem;
+      cursor: pointer;
+      transition: background 0.2s;
+    }
+
+    button:hover {
+      background: #0ea5e9;
+    }
+
+    .howto {
+      background: #111827;
+      padding: 20px;
+      border-radius: 12px;
+      margin-top: 50px;
+      line-height: 1.6;
+    }
+
+    .howto h2 {
+      margin-top: 0;
+      color: #4ade80;
+    }
+
+    .howto ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    .howto li {
+      margin: 10px 0;
+      background: #1f2937;
+      padding: 10px;
+      border-radius: 8px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+      background: #0f172a;
+      color: #9ca3af;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>🌍 Minecraft Shop</h1>
+    <p>Hol dir deine Ränge, Items & Extras für das ultimative Spielerlebnis!</p>
+  </header>
+
+  <div class="container">
+    <h2>💎 Ränge</h2>
+    <div class="card-grid">
+      <div class="card">
+        <h3>VIP</h3>
+        <p>Alle Basisvorteile</p>
+        <p class="price">15 €</p>
+        <button>Kaufen</button>
+      </div>
+      <div class="card">
+        <h3>VIP+</h3>
+        <p>Bonus-Kit & höhere Priorität</p>
+        <p class="price">20 €</p>
+        <button>Kaufen</button>
+      </div>
+      <div class="card">
+        <h3>Mystery</h3>
+        <p>Exklusiver Rang mit geheimen Vorteilen</p>
+        <p class="price">25 €</p>
+        <button>Kaufen</button>
+      </div>
+      <div class="card">
+        <h3>Legendary</h3>
+        <p>Legendäre Vorteile & Kits</p>
+        <p class="price">30 €</p>
+        <button>Kaufen</button>
+      </div>
+      <div class="card">
+        <h3>Mythic</h3>
+        <p>Mythische Kräfte, exklusiv für dich</p>
+        <p class="price">35 €</p>
+        <button>Kaufen</button>
+      </div>
+    </div>
+
+    <h2>⚔️ Items</h2>
+    <div class="card-grid">
+      <div class="card">
+        <h3>Netherite Pickaxe (OP)</h3>
+        <p class="price">5 €</p>
+        <button>Kaufen</button>
+      </div>
+      <div class="card">
+        <h3>Netherite Schwert (OP)</h3>
+        <p class="price">7 €</p>
+        <button>Kaufen</button>
+      </div>
+      <div class="card">
+        <h3>Netherite Rüstung (OP, komplett)</h3>
+        <p class="price">12 €</p>
+        <button>Kaufen</button>
+      </div>
+    </div>
+
+    <h2>🔥 Extras</h2>
+    <div class="card-grid">
+      <div class="card">
+        <h3>XP-Booster (24h)</h3>
+        <p class="price">3 €</p>
+        <button>Kaufen</button>
+      </div>
+      <div class="card">
+        <h3>Fly-Recht (7 Tage)</h3>
+        <p class="price">7 €</p>
+        <button>Kaufen</button>
+      </div>
+      <div class="card">
+        <h3>Kit God</h3>
+        <p>OP-Gear, Goldäpfel, Tränke</p>
+        <p class="price">15 €</p>
+        <button>Kaufen</button>
+      </div>
+      <div class="card">
+        <h3>Eigener NPC (mit Name)</h3>
+        <p class="price">25 €</p>
+        <button>Kaufen</button>
+      </div>
+    </div>
+
+    <div class="howto">
+      <h2>📖 Anleitung</h2>
+      <ul>
+        <li>1. Wähle dein gewünschtes Paket.</li>
+        <li>2. Klicke auf <b>Kaufen</b>.</li>
+        <li>3. Folge den Anweisungen zur Bezahlung.</li>
+        <li>4. Dein Rang oder Item wird automatisch freigeschaltet!</li>
+      </ul>
+    </div>
+  </div>
+
+  <footer>
+    © 2025 Minecraft-Shop | Alle Rechte vorbehalten
+  </footer>
+
+</body>
+</html>
